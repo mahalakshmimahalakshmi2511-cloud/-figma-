@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>fingma template</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+           <img src="dot.png">ElegantInteriors
+        </div>
+
+        <nav class="nav-links" id="mobileMenu">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#resources">Resources</a>
+            <a href="#contact">Contact</a>
+
+            <button class="login-btn mobile-btn">Login</button>
+            <button class="start-btn mobile-btn">Get started</button>
+        </nav>
+
+        <!-- Mobile Menu Icon -->
+        <div>
+            <i class="fa-solid fa-bars menu-btn" onclick="toggleMenu()"></i>
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+    <h1>Sophisticated Designs<br>for Modern Living</h1>
+
+    <p>Elegant Designs. Exceptional Results.<br>
+       Elevating Your Home’s Aesthetic.</p>
+
+    <button class="btn">Get Started →</button>
+
+    <div class="container">
+        <img src="home1.png" class="img base">
+        <img src="home2.png" class="img top">
+    </div>
+
+</section>
+
+
+    <!-- TESTIMONIAL SECTION -->
+    <section class="testimonials" id="about">
+        <h2>What our clients say</h2>
+        <p>Our clients rave about the transformation of their spaces, highlighting our attention to detail and creative flair.</p>
+
+        <div class="testimonial-grid">
+
+            <div class="card fade">
+                <img src="p1.png">
+                <h3>John Carter</h3>
+                <p>Our living room was completely <br> transformed. <br> The team captured our vision perfectly<br> and exceeded expectations.</p>
+
+                 <div class="icons">
+                    <i class="fa-solid fa-envelope"></i>
+                    <i class="fa-solid fa-phone"></i>
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+            </div>
+
+            <div class="card fade" >
+                <img src="p2.png">
+                <h3>Sophie Moore</h3>
+                <p>Professional and creative! the design<br> Smooth process and stunning results.<br> Highly recommend their services.</p>
+
+                 <div class="icons">
+                    <i class="fa-solid fa-envelope"></i>
+                    <i class="fa-solid fa-phone"></i>
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+            </div>
+
+            <div class="card fade">
+                <img src="p3.png">
+                <h3>Matt Cannon</h3>
+                <p>Attention to detail and <br>quality—turned our house into a home we love.<br>Outstanding work!</p>
+                 <div class="icons">
+                    <i class="fa-solid fa-envelope"></i>
+                    <i class="fa-solid fa-phone"></i>
+                    <i class="fa-solid fa-globe"></i>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="resources">
+        <h2>Our Services</h2>
+        <p>We offer bespoke interior design solutions tailored to your needs, ensuring beauty and functionality.</p>
+
+        <div class="service-grid">
+
+            <div class="service-card fade">
+                <img src="room1.png">
+                <p>Step into a space designed for pure relaxation and refined comfort.
+                    This modern lounge setting combines soft lighting, elegant seating, and a warm color palette to create an inviting atmosphere. The unique pendant lights add a touch of luxury, while the cozy armchairs offer the perfect spot for intimate conversations or quiet reading moments.
+                    rooms, lounges, and sophisticated waiting areas.</p>
+            </div>
+
+            <div class="service-card fade">
+                <img src="room2.png">
+                <p>Elevate your living room with the beauty of minimalist design.
+                This spacious, sunlit setup highlights a sleek wooden coffee table that blends functionality with modern elegance. The natural wood texture adds warmth to the space, while the soft furnishings and indoor greenery create a refreshing and harmonious environment.
+                Perfect for homes that value simplicity and style, this interior showcases how thoughtful design can bring balance, comfort, and personality to everyday living.</p>
+            </div>
+
+            <div class="service-card fade">
+                <img src="romm3.png">
+                <p>Discover the art of creating a peaceful sanctuary.
+This cozy neutral-toned bedroom uses earthy textures, soft fabrics, and natural décor elements to promote rest and relaxation. The low platform bed adds a contemporary touch, while the warm lighting and subtle accessories make the space feel grounded and serene.
+Designed for those who appreciate calmness and minimalism, this bedroom transforms modern living into a soothing retreat, perfect for unwinding after a long day.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+     <!-- ===== DEMO SECTION ===== -->
+    <section class="demo-section">
+        <h2>Watch Our Demo for Confirmation</h2>
+        <p class="subtitle">
+            Explore our demo video to see our design solutions in action.<br>
+            Get a clear view of the quality and craftsmanship we deliver.
+        </p>
+
+        <div class="demo-box" style="border: solid lightgray;">
+            <div class="demo-image">
+                <img src="v1.png" alt="Demo Image">
+                
+            </div>
+
+            <div class="demo-content">
+                <h1 class="brand">facebook</h1>
+                <p>
+                    This beautifully curated interior scene captures the essence of modern comfort. The warm pendant lighting enhances the inviting atmosphere, while the stylish armchairs provide a perfect blend of form and function. Whether used for intimate conversations or quiet relaxation, this space reflects elegance, serenity, and contemporary design at its finest
+                </p><br>
+                <span class="author">John Carter</span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact-section" id="contact">
+        <div class="contact-left">
+            <h4>CONTACT US</h4>
+            <h2>Ready to start your <br> design journey?</h2>
+            <p>
+             Your Vision, Our Expertise
+Whether you're planning a complete makeover or a subtle enhancement, our design team is ready to assist you with curated solutions. Tell us what you’re looking for, and we’ll create a detailed plan designed exclusively for you.
+Connect with us today and experience design that elevates your lifestyle.
+
+
+            </p>
+
+            <form>
+                <input type="text" placeholder="Name">
+                <input type="email" placeholder="Email">
+                <textarea placeholder="Please type your message here..."></textarea>
+                <button type="submit">Send message</button>
+            </form>
+        </div>
+
+        <div class="contact-image">
+            <img src="last.png" class="back">
+            <img src="last1.png" class="front">
+        </div>
+    </section>
+
+
+    <script src="main.js"></script>
+
+</body>
+</html>

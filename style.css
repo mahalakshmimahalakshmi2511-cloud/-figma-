@@ -1,0 +1,539 @@
+/* --------------------
+   GLOBAL STYLES
+----------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #faf8f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+
+/* --------------------
+   NAVBAR
+----------------------- */
+.navbar {
+    width: 100%;
+    padding: 10px 6%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-links a:hover {
+    color: #90ee90;
+    transition: 0.3s ease;
+}
+
+#mobileMenu {
+    right: -250px;   
+    transition: 0.3s ease;
+    position: fixed;
+}
+
+#mobileMenu.active {
+    right: 0;        
+}
+
+
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin:-10px;
+}
+.logo img{
+    width: 20px ;
+}
+.nav-links{
+    padding: 400px;
+}
+
+.nav-links a {
+    margin-left: 50px;
+    text-decoration: none;
+    color: #333;
+
+    font-weight: 500;
+}
+
+.login-btn,
+.start-btn {
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.login-btn {
+    background: transparent;
+    border: 1px solid #ccc;
+}
+
+.start-btn {
+    background: #a4ce7a;
+    color: #fff;
+}
+
+/* MOBILE MENU */
+.menu-btn {
+    display: block;
+    font-size: 26px;
+}
+
+/* --------------------
+   HERO SECTION
+----------------------- */
+.hero {
+    text-align: center;
+    padding: 80px 8%;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.hero p {
+    margin-top: 10px;
+    color: #555;
+    font-size: 18px;
+}
+
+.btn {
+    margin-top: 20px;
+    background: #a4ce7a;
+    padding: 14px 30px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+}
+
+.container {
+    margin-top: 40px;
+    position: relative;
+    width: 90%;
+    max-width: 800px;
+    margin-top: 200px;
+}
+
+.container .base {
+    border-radius: 20px;
+    width: 70%;
+    margin-left: -100px;
+   
+
+}
+
+.container .top {
+    position: absolute;
+    right: -200px;
+    bottom: 60px;
+    width: 70%;
+    bottom: 100px;
+    border-radius: 20px;
+}
+
+/* --------------------
+   TESTIMONIAL SECTION
+----------------------- */
+.testimonials {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.testimonial-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background:transparent;
+    padding: 20px;
+    border: solid lightgray;
+    border-radius: 16px;
+    
+}
+
+.card img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+.icons {
+    margin-top: 10px;
+
+}
+
+.icons i {
+    margin: 0 10px;
+    color: #777;
+   
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.8);
+
+}
+
+/* --------------------
+   SERVICES SECTION
+----------------------- */
+.services {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.service-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    background: transparent;
+    padding: 0px;
+    border-radius: 16px;
+    border: solid lightgray;
+
+}
+
+.service-card p {
+    margin-top: 10px;
+    font-size: 15px;
+    color: #555;
+}
+/* MOBILE – 600px */
+/* MOBILE VIEW — PERFECT FOR MOST PHONES */
+@media (max-width: 480px) {
+
+    /* FIX WIDTH → MATCH OTHER PAGES */
+    .services {
+        width: 100%;
+        max-width: 100%;
+        padding: 0 16px;   /* same side padding as other pages */
+        margin: 0 auto;
+    }
+
+    .services h2 {
+        font-size: 24px;
+    }
+
+    .services p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .service-card {
+        padding: 14px;
+    }
+
+    .service-card img {
+        border-radius: 12px;
+        width: 100%;       /* important → removes extra width */
+    }
+
+    .service-card p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+}
+
+
+
+
+/* --------------------
+   DEMO SECTION
+----------------------- */
+.demo-section {
+    padding: 80px 8%;
+    text-align: center;
+    border: solid ;
+    border-radius: 20px;
+}
+
+.demo-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 10px;
+    color: #555;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* MAIN BOX LAYOUT */
+.demo-box {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+/* IMAGE */
+.demo-image img {
+    width: 100%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.demo-content {
+    text-align: left;
+    
+
+
+}
+
+.demo-content .brand {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.demo-content p {
+    color: #444;
+    line-height: 1.7;
+}
+
+.author {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+
+
+/* --------------------
+   RESPONSIVE DESIGN
+----------------------- */
+
+/* TABLETS – 900px */
+@media (max-width: 900px) {
+    .demo-box {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .demo-content {
+        text-align: center;
+    }
+
+    .demo-content .brand {
+        font-size: 34px;
+    }
+}
+
+/* MOBILE – 600px */
+@media (max-width: 600px) {
+    .demo-section h2 {
+        font-size: 26px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .demo-content .brand {
+        font-size: 28px;
+    }
+
+    .demo-content p {
+        font-size: 15px;
+    }
+}
+
+/* --------------------
+   CONTACT SECTION
+----------------------- */
+.contact-section {
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.contact-left h4 {
+    letter-spacing: 2px;
+    color: #777;
+}
+
+.contact-left h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.contact-left p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+form button {
+    background: #a4ce7a;
+    padding: 14px 30px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+}
+
+.contact-image {
+    position: relative;
+}
+
+.contact-image .back {
+    border-radius: 20px;
+    width: 70%;
+    margin-left: 200px;
+
+
+}
+
+.contact-image .front {
+    position: absolute;
+    right: 200px;
+    bottom: 200px;
+    width: 70%;
+    border-radius: 20px;
+    
+   
+}
+
+/* TABLET – 900px */
+@media (max-width: 900px) {
+
+    .demo-box,
+    .contact-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .demo-content {
+        text-align: center;
+    }
+}
+
+/* MOBILE – 768px */
+@media (max-width: 768px) {
+
+    /* SHOW MENU BUTTON */
+    .menu-btn {
+        display: block;
+        font-size: 32px;
+        cursor: pointer;
+        z-index: 999;
+    }
+
+    /* MOBILE MENU (HIDDEN DEFAULT) */
+    .nav-links {
+        position: absolute;
+        display: block;
+        top: 80px;
+        right: 40px;
+        width: 220px;
+        background: white;
+        padding: 20px;
+        gap: 15px;
+        border-radius: 12px;
+        box-shadow: 0 5px 25px rgba(0,0,0,0.8);
+    }
+    .nav-links button{
+       margin: 5px;
+
+    }
+
+
+    .nav-links a {
+        margin: 10px 0;
+        display: block;
+        font-size: 16px;
+    }
+    
+
+    /* HERO IMAGES */
+    .container {
+        text-align: center;
+    }
+
+    .container .base {
+        width: 100%;
+        max-width: 70%;
+        margin: px;
+        position:absolute;
+        bottom: -50px;
+        left: 100px;
+    }
+    .container .top {
+        width: 100%;
+        max-width: 70%;
+        margin: 10px;
+        position:absolute;
+        top: -170px;
+        left: 90px;
+    }
+
+    /* CONTACT IMAGES */
+    .contact-image .back {
+        width: 100%;
+        max-width: 70%;
+        margin: 0;
+        position: absolute;
+        right: 80px;
+        bottom: -500px;
+    }
+    .contact-image .front {
+        width: 100%;
+        max-width: 60%;
+        margin: 0;
+        position: absolute;
+        left: 150px;
+        bottom: -350px;
+    }
+
+
+}
+
